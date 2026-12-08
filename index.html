@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="search">
+            <img class="logo" src="./image.png" alt="">
+
+            <input class="Find" type="search"
+                placeholder="Find the book you are looking for                                          🔍">
+
+            <h3 class="Log">Log in</h3>
+            <h3 class="Sign">Sign in</h3>
+        </div>
+        <div class="menu">
+            <a href="#Home " class="Home active">Home</a>
+            <a href="#Bestseller" class="Home ">Bestseller</a>
+            <a href="#Category" class="Home ">Category</a>
+            <a href="#Community" class="Home ">Community</a>
+            <button id="tungi_tuyma" class="rejim_tuyma">🌙</button>
+        </div>
+    </header>
+    <section id="Home">
+        <div class="center">
+            <div class="restangle"></div>
+            <div class="siziq"></div>
+            <div class="sizq"></div>
+
+            <h1 class="Book_is">Book is a <br> window to the world</h1>
+            <p class="wake">wake up your dream by reading a book every day</p>
+            <h3 class="Read">Read Now</h3>
+        </div>
+        <img class="qaptali" src="./image copy 2.png" alt="">
+        <div class="usti">
+            <h1 class="Popular">Reccommendations</h1>
+            <h2 class="View">View All</h2>
+        </div>
+        <div class="bari">
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>
+                        <div class="barshesi">
+                            <div class="tobesi">
+                                <button class="birinshi_bet active"
+                                    onclick="switchTab(event, 'sharhlar')">Sharhlar</button>
+                                <button class="birinshi_bet" onclick="switchTab(event, 'xarakteristika')">Xarakteristika
+                                    / Audio haqida</button>
+                            </div>
+
+                            <div id="sharhlar" class="video active">
+                                <div class="jaziw">
+
+                                    <img class="profil" src="./i.webp" alt="">
+                                    <form>
+                                        <div class="books">
+                                            <label for="ism">
+                                                <h2>4.6 <span class="stars">⭐⭐⭐⭐⭐</span></h2>
+                                                <p>⭐ 1,235 </p>
+                                                <p>👨‍⚕️ 1,235 </p>
+                                            </label>
+                                            <input type="text" id="abat" value="Abatbek Ayapbergenov" readonly>
+                                        </div>
+
+                                        <div class="form-grupp">
+
+                                            <textarea id="ABAT" placeholder="Matin yozing"></textarea>
+                                        </div>
+
+                                        <button type="button" onclick="submit()">kiritish</button>
+                                    </form>
+
+                                    <div class="komment">
+                                        <img class="profil" src="./i.webp" alt="">
+                                        <h4>Abatbek Ayapbergenov
+                    </h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+                </div>
+                <div class="uzin_siziq"></div>
+                <div class="komment">
+                    <img class="profil" src="./i.webp" alt="">
+                    <h4>Abatbek Ayapbergenov</h1>
+                        <p>02.15.2026</p>
+                        <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                            dicta
+                            possimus et voluptates!</h1>
+                </div>
+                <div class="uzin_siziq"></div>
+
+                <div class="komment">
+                    <img class="profil" src="./i.webp" alt="">
+                    <h4>Abatbek Ayapbergenov</h1>
+                        <p>02.15.2026</p>
+                        <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                            dicta
+                            possimus et voluptates!</h1>
+                </div>
+                <div class="uzin_siziq"></div>
+
+                <div class="komment">
+                    <img class="profil" src="./i.webp" alt="">
+                    <h4>Abatbek Ayapbergenov</h1>
+                        <p>02.15.2026</p>
+                        <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                            dicta
+                            possimus et voluptates!</h1>
+                </div>
+                <div class="uzin_siziq"></div>
+
+                <div class="komment">
+                    <img class="profil" src="./i.webp" alt="">
+                    <h4>Abatbek Ayapbergenov</h1>
+                        <p>02.15.2026</p>
+                        <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                            dicta
+                            possimus et voluptates!</h1>
+                </div>
+                <div class="uzin_siziq"></div>
+
+
+
+            </div>
+
+            <div id="reviews-list"></div>
+        </div>
+
+        <div id="xarakteristika" class="video">
+            <img class="copyy" src="./image copyy.png" alt="">
+            <div class="hammesi">
+                <h3>Kitob nomi:Bintang</h3>
+                <h3>Muallif:Notion Paul</h3>
+                <h3>Kategoriya:Biznes</h3>
+                <h3>Narxi: 600000UZS</h3>
+                <h3>⭐⭐⭐⭐⭐ 1600ta sharh</h3>
+                <h4>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ut maxime, id cupiditate praesentium
+                    minima
+                    qui
+                    accusantium <br>assumenda accusamus quos ad numquam fugiat! Tenetur doloribus accusamus <br>eligendi
+                    hic
+                    maxime
+                    officia tempore saepe accusantium blanditiis, <br>iusto ullam neque, enim deleniti rerum quibusdam
+                    aliquid
+                    error
+                    nostrum maiores <br>itaque rem cumque. In, sequi corporis?</h4>
+                <div class="ekewi">
+                    <h1 class="Add">🛒 Add to card</h1>
+                    <h1 class="Ulashish">🖇 Ulashish</h1>
+                </div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+        </div>
+        </div>
+        </h1>
+
+        </div>
+        </div>
+
+        <div class="bintang">
+            <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+            <div class="binta">
+                <h1>Bintang</h1>
+                <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+            </div>
+            <h2>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+            </h2>
+            <h3>Tere Liye</h3>
+            <h2>600 000 UZS </h2>
+            <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+            <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+
+                <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                <h1>
+                    <div class="barshesi">
+                        <div class="tobesi">
+                            <button class="birinshi_bet active" onclick="switchTab(event, 'sharhlar')">Sharhlar</button>
+                            <button class="birinshi_bet" onclick="switchTab(event, 'xarakteristika')">Xarakteristika /
+                                Audio haqida</button>
+                        </div>
+
+                        <div id="sharhlar" class="video active">
+                            <div class="jaziw">
+
+                                <img class="profil" src="./i.webp" alt="">
+                                <form>
+                                    <div class="books">
+                                        <label for="ism">
+                                            <h2>4.6 <span class="stars">⭐⭐⭐⭐⭐</span></h2>
+                                            <p>⭐ 1,235 </p>
+                                            <p>👨‍⚕️ 1,235 </p>
+                                        </label>
+                                        <input type="text" id="abat" value="Abatbek Ayapbergenov" readonly>
+                                    </div>
+
+                                    <div class="form-grupp">
+
+                                        <textarea id="ABAT" placeholder="Matin yozing"></textarea>
+                                    </div>
+
+                                    <button type="button" onclick="submit()">kiritish</button>
+                                </form>
+
+                                <div class="komment">
+                                    <img class="profil" src="./i.webp" alt="">
+                                    <h4>Abatbek Ayapbergenov
+                </h1>
+                <p>02.15.2026</p>
+                <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium dicta
+                    possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+
+
+        </div>
+
+        <div id="reviews-list"></div>
+        </div>
+
+        <div id="xarakteristika" class="video">
+            <img class="copyy" src="./image copyy.png" alt="">
+            <div class="hammesi">
+                <h3>Kitob nomi:Bintang</h3>
+                <h3>Muallif:Notion Paul</h3>
+                <h3>Kategoriya:Biznes</h3>
+                <h3>Narxi: 600000UZS</h3>
+                <h3>⭐⭐⭐⭐⭐ 1600ta sharh</h3>
+                <h4>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ut maxime, id cupiditate praesentium
+                    minima
+                    qui
+                    accusantium <br>assumenda accusamus quos ad numquam fugiat! Tenetur doloribus accusamus <br>eligendi
+                    hic
+                    maxime
+                    officia tempore saepe accusantium blanditiis, <br>iusto ullam neque, enim deleniti rerum quibusdam
+                    aliquid
+                    error
+                    nostrum maiores <br>itaque rem cumque. In, sequi corporis?</h4>
+                <div class="ekewi">
+                    <h1 class="Add">🛒 Add to card</h1>
+                    <h1 class="Ulashish">🖇 Ulashish</h1>
+                </div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+        </div>
+        </div>
+        </h1>
+
+        </div>
+        </div>
+
+        <div class="bintang">
+            <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+            <div class="binta">
+                <h1>Bintang</h1>
+                <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+            </div>
+            <h2>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+            </h2>
+            <h3>Tere Liye</h3>
+            <h2>600 000 UZS </h2>
+            <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+            <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                <h1>
+                    <div class="barshesi">
+                        <div class="tobesi">
+                            <button class="birinshi_bet active" onclick="switchTab(event, 'sharhlar')">Sharhlar</button>
+                            <button class="birinshi_bet" onclick="switchTab(event, 'xarakteristika')">Xarakteristika /
+                                Audio haqida</button>
+                        </div>
+
+                        <div id="sharhlar" class="video active">
+                            <div class="jaziw">
+
+                                <img class="profil" src="./i.webp" alt="">
+                                <form>
+                                    <div class="books">
+                                        <label for="ism">
+                                            <h2>4.6 <span class="stars">⭐⭐⭐⭐⭐</span></h2>
+                                            <p>⭐ 1,235 </p>
+                                            <p>👨‍⚕️ 1,235 </p>
+                                        </label>
+                                        <input type="text" id="abat" value="Abatbek Ayapbergenov" readonly>
+                                    </div>
+
+                                    <div class="form-grupp">
+
+                                        <textarea id="ABAT" placeholder="Matin yozing"></textarea>
+                                    </div>
+
+                                    <button type="button" onclick="submit()">kiritish</button>
+                                </form>
+
+                                <div class="komment">
+                                    <img class="profil" src="./i.webp" alt="">
+                                    <h4>Abatbek Ayapbergenov
+                </h1>
+                <p>02.15.2026</p>
+                <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium dicta
+                    possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+
+
+        </div>
+
+        <div id="reviews-list"></div>
+        </div>
+
+        <div id="xarakteristika" class="video">
+            <img class="copyy" src="./image copyy.png" alt="">
+            <div class="hammesi">
+                <h3>Kitob nomi:Bintang</h3>
+                <h3>Muallif:Notion Paul</h3>
+                <h3>Kategoriya:Biznes</h3>
+                <h3>Narxi: 600000UZS</h3>
+                <h3>⭐⭐⭐⭐⭐ 1600ta sharh</h3>
+                <h4>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ut maxime, id cupiditate praesentium
+                    minima
+                    qui
+                    accusantium <br>assumenda accusamus quos ad numquam fugiat! Tenetur doloribus accusamus <br>eligendi
+                    hic
+                    maxime
+                    officia tempore saepe accusantium blanditiis, <br>iusto ullam neque, enim deleniti rerum quibusdam
+                    aliquid
+                    error
+                    nostrum maiores <br>itaque rem cumque. In, sequi corporis?</h4>
+                <div class="ekewi">
+                    <h1 class="Add">🛒 Add to card</h1>
+                    <h1 class="Ulashish">🖇 Ulashish</h1>
+                </div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+        </div>
+        </div>
+        </h1>
+
+        </div>
+        </div>
+
+        <div class="bintang">
+            <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+            <div class="binta">
+                <h1>Bintang</h1>
+                <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+            </div>
+            <h2>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+            </h2>
+            <h3>Tere Liye</h3>
+            <h2>600 000 UZS </h2>
+            <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+            <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                <h1>
+                    <div class="barshesi">
+                        <div class="tobesi">
+                            <button class="birinshi_bet active" onclick="switchTab(event, 'sharhlar')">Sharhlar</button>
+                            <button class="birinshi_bet" onclick="switchTab(event, 'xarakteristika')">Xarakteristika /
+                                Audio haqida</button>
+                        </div>
+
+                        <div id="sharhlar" class="video active">
+                            <div class="jaziw">
+
+                                <img class="profil" src="./i.webp" alt="">
+                                <form>
+                                    <div class="books">
+                                        <label for="ism">
+                                            <h2>4.6 <span class="stars">⭐⭐⭐⭐⭐</span></h2>
+                                            <p>⭐ 1,235 </p>
+                                            <p>👨‍⚕️ 1,235 </p>
+                                        </label>
+                                        <input type="text" id="abat" value="Abatbek Ayapbergenov" readonly>
+                                    </div>
+
+                                    <div class="form-grupp">
+
+                                        <textarea id="ABAT" placeholder="Matin yozing"></textarea>
+                                    </div>
+
+                                    <button type="button" onclick="submit()">kiritish</button>
+                                </form>
+
+                                <div class="komment">
+                                    <img class="profil" src="./i.webp" alt="">
+                                    <h4>Abatbek Ayapbergenov
+                </h1>
+                <p>02.15.2026</p>
+                <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium dicta
+                    possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+            <div class="komment">
+                <img class="profil" src="./i.webp" alt="">
+                <h4>Abatbek Ayapbergenov</h1>
+                    <p>02.15.2026</p>
+                    <h4>Lorem ipsum dolor sit amet, <br> consectetur adipisicing elit. Adipisci vel <br> accusantium
+                        dicta
+                        possimus et voluptates!</h1>
+            </div>
+            <div class="uzin_siziq"></div>
+
+
+
+        </div>
+
+        <div id="reviews-list"></div>
+        </div>
+
+        <div id="xarakteristika" class="video">
+            <img class="copyy" src="./image copyy.png" alt="">
+            <div class="hammesi">
+                <h3>Kitob nomi:Bintang</h3>
+                <h3>Muallif:Notion Paul</h3>
+                <h3>Kategoriya:Biznes</h3>
+                <h3>Narxi: 600000UZS</h3>
+                <h3>⭐⭐⭐⭐⭐ 1600ta sharh</h3>
+                <h4>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ut maxime, id cupiditate praesentium
+                    minima
+                    qui
+                    accusantium <br>assumenda accusamus quos ad numquam fugiat! Tenetur doloribus accusamus <br>eligendi
+                    hic
+                    maxime
+                    officia tempore saepe accusantium blanditiis, <br>iusto ullam neque, enim deleniti rerum quibusdam
+                    aliquid
+                    error
+                    nostrum maiores <br>itaque rem cumque. In, sequi corporis?</h4>
+                <div class="ekewi">
+                    <h1 class="Add">🛒 Add to card</h1>
+                    <h1 class="Ulashish">🖇 Ulashish</h1>
+                </div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+            <h2 class="audiobook">audiobook</h2>
+            <div class="uzin_siziq"></div>
+            <div class="music">
+                <i class="fa-solid fa-music"></i>
+                <h4 class="audioboook">1.audiobook</h4>
+                <div class="iconka"><i class="fa-regular fa-circle-play"></i></div>
+            </div>
+        </div>
+        </div>
+        </h1>
+
+        </div>
+        </div>
+
+        </div>
+        <div class="usti">
+            <h1 class="Popular">Popular</h1>
+            <h2 class="View">View All</h2>
+        </div>
+        <div class="bari">
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+        </div>
+        <div class="usti">
+            <h1 class="Popular">New books</h1>
+            <h2 class="View">View All</h2>
+        </div>
+        <div class="bari">
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+            <div class="bintang">
+                <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                <div class="binta">
+                    <h1>Bintang</h1>
+                    <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                </div>
+                <h2>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                    <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                </h2>
+                <h3>Tere Liye</h3>
+                <h2>600 000 UZS </h2>
+                <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i></h2>
+
+
+                <div class="ishki_tarepi" id="ishki_tarepi">
+
+
+                    <button class="btn_jabilganda" onclick="close_basilsa()">close</button>
+
+
+                    <h1>lorem200</h1>
+
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="sub">
+
+            <div class="res"></div>
+            <div class="siz"></div>
+            <div class="sizi"></div>
+            <h1>Recommended books from you to rewiew</h1>
+            <form>
+                <div class="books">
+                    <label for="ism">NAME:</label>
+                    <input type="text" id="abat" value="Abatbek" readonly>
+                </div>
+
+                <div class="form-grupp">
+                    <label for="ABAT">Recommended:</label>
+                    <textarea id="ABAT" placeholder="write your Reccommendation"></textarea>
+                </div>
+
+                <button type="button" onclick="submit()">Submit</button>
+            </form>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>I recommend</th>
+                    </tr>
+                </thead>
+                <tbody id="Recommended">
+
+                </tbody>
+            </table>
+        </div>
+
+
+
+
+        <div class="obod">
+            <div class="bod">
+                <label class="tiykar" for="ashil-1">
+                    <input class="ashilganda" id="ashil-1" type="radio" name="gruppa">
+                    <input class="jabilganda" id="jabil-1" type="radio" name="gruppa">
+
+                    <div class="basi">
+                        <img class="bas" src="./ggggg.webp" alt="">
+                    </div>
+                    <div class="sirti">
+                        <div class="box">
+                            <div class="ati">
+                                <span class="span">Eka Ardilah</span>
+                            </div>
+                            <div class="tekst">I feel very helpful with all the books provided, so I do my job easily
+                                and happily </div>
+                        </div>
+                    </div>
+                    <label for="jabil-1" class="tuymeshe">
+                        <span class="tuymeshe__teksti">CLOSE</span>
+                    </label>
+                </label>
+
+                <label class="tiykar" for="ashil-2">
+                    <input class="ashilganda" id="ashil-2" type="radio" name="gruppa">
+                    <input class="jabilganda" id="jabil-2" type="radio" name="gruppa">
+
+                    <div class="basi">
+                        <img class="bas" src="./uuu.webp" alt="">
+                    </div>
+                    <div class="sirti">
+                        <div class="box">
+                            <div class="ati">
+                                <span class="span">Hazar Hamzah</span>
+                            </div>
+                            <div class="tekst">Thank you. Many good books to accompany everyday</div>
+                        </div>
+                    </div>
+                    <label for="jabil-2" class="tuymeshe">
+                        <span class="tuymeshe__teksti">CLOSE</span>
+                    </label>
+                </label>
+
+                <label class="tiykar" for="ashil-3">
+                    <input class="ashilganda" id="ashil-3" type="radio" name="gruppa">
+                    <input class="jabilganda" id="jabil-3" type="radio" name="gruppa">
+
+                    <div class="basi">
+                        <img class="bas" src="./jjjj.webp" alt="">
+                    </div>
+                    <div class="sirti">
+                        <div class="box">
+                            <div class="ati">
+                                <span class="span">Khuerunnisa</span>
+                            </div>
+                            <div class="tekst">Thanks team, many recommended books for me to read</div>
+                        </div>
+                    </div>
+                    <label for="jabil-3" class="tuymeshe">
+                        <span class="tuymeshe__teksti">CLOSE</span>
+                    </label>
+                </label>
+
+            </div>
+        </div>
+    </section>
+    <section id="Community">
+        <h1>MENING KITOBLARIM</h1>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+        <div class="kitob_posteri">
+            <img class="suret" src="./image copy.png" alt="">
+            <h2>kitob nomi</h2>
+            <h2>kitob narxi</h2>
+            <button class="sotib_olish">🛒 sotib olish</button>
+            <button class="ochirish">🗑 ochirish</button>
+        </div>
+        <div class="uzin_siziq"></div>
+
+    </section>
+
+
+    <section id="Category">
+
+        <div class="narxi">
+            <h3 class="jaziwi">Narx</h3>
+
+            <div class="nirqi">
+                <span>0 UZS</span>
+                <span id="maxPriceText">100 000 UZS</span>
+            </div>
+
+            <div class="keyingi_qatar">
+                <input type="range" min="0" max="100000" value="50000" class="nirq_qatari" id="priceRange">
+            </div>
+        </div>
+
+        <div class="formatlaw">
+            <h3 class="basindagi_sozi">Format</h3>
+
+            <label class="audio_labeli">
+                <input type="checkbox" name="format" value="audio" id="chkAudio">
+                <span class="audio_spani"></span>
+                <span class="audio_audio">Audio</span>
+            </label>
+
+            <label class="audio_labeli">
+                <input type="checkbox" name="format" value="podkast" id="chkPodkast">
+                <span class="audio_spani"></span>
+                <span class="audio_audio">Podkast</span>
+            </label>
+        </div>
+
+        <div class="manzil">
+            <label class="gilem">
+                <span class="patalok">Yuqori baho</span>
+                <div class="perde">
+                    <input type="checkbox" id="swPurple">
+                    <span class="slider kreslo"></span>
+                </div>
+            </label>
+
+            <label class="gilem">
+                <span class="patalok">Chegirmali</span>
+                <div class="perde">
+                    <input type="checkbox" id="swGreen" checked>
+                    <span class="slider klaviatura"></span>
+                </div>
+            </label>
+        </div>
+
+        <div class="manzil">
+            <div class="basindagi" id="accordionToggle">
+                Janrlar
+                <span class="belgi" id="arrow">❯</span>
+            </div>
+
+            <ul class="ullar" id="genreList">
+                <li class="ishindegiler active">Janrlar</li>
+                <li class="ishindegiler">Janrlar</li>
+                <li class="ishindegiler">Janrlar</li>
+            </ul>
+        </div>
+
+
+
+
+
+        <div class="barshe_barshesi">
+            <div class="barchasi">
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+                <div class="bintang">
+                    <img class="bin" src="./image copy.png" alt="" onclick="bintang_ashil()">
+                    <div class="binta">
+                        <h1>Bintang</h1>
+                        <h1 class="heart"> <i class="fa-regular fa-heart" style="color: rgb(158, 158, 156);"></i></h1>
+                    </div>
+                    <h2>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(12, 255, 7);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(145, 147, 145);"></i>
+                    </h2>
+                    <h3>Tere Liye</h3>
+                    <h2>600 000 UZS </h2>
+                    <h2 class="korzinka"><i class="fa-solid fa-cart-shopping" style="color: rgb(242, 240, 235);"></i>
+                    </h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="Bestseller">
+        <footer class="uy_foni">
+            <div class="gilem">
+
+                <div class="kreslo divan">
+                    <h2 class="shkaflar">Review<span>Book</span></h2>
+                    <p class="pesh">Is the best place to review a book</p>
+                </div>
+
+                <div class="kreslo">
+                    <h4 class="perde">Navigation</h4>
+                    <ul class="ustel">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Bestseller</a></li>
+                        <li><a href="#">Category</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="kreslo">
+                    <h4 class="perde">Company</h4>
+                    <ul class="ustel oturgish">
+                        <li><a href="mailto:admin@reviewbook.com">admin@reviewbook.com</a></li>
+                        <li>Jln. Stiabudhi No. 193</li>
+                        <li>Bandung Indonesia</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="esik">
+                <div class="ayna">&copy; 2021 ReviewBook. All rights reserved.</div>
+                <div class="saat">
+                    <a href="#" class="shiraq"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="shiraq"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </section>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
